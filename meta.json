@@ -1,7 +1,8 @@
 {
   "aggiornato": "2026-12-29",
-  "offerte": 3958,
+  "offerte": 21895,
   "catene": 36,
-  "citta": 43,
-  "formato": "prodotto|dettaglio|img|negozio|citta|lat|lon|prezzo|date|nota"
+  "citta": 129,
+  "formato": "prodotto|dettaglio|img|negozio|citta|lat|lon|prezzo|date|nota",
+  "fonte": "Volantini ufficiali delle catene; negozi ed edizioni zonali verificati anche via Radar Volantini - Prezzi in Vista (https://www.prezzinvista.it/) e OpenStreetMap"
 }
