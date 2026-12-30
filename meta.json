@@ -1,6 +1,7 @@
 {
-  "aggiornato": "2026-12-29",
-  "offerte": 21895,
+  "aggiornato": "2026-12-30",
+  "offerte": 23288,
+  "sha256_offerte": "22dce67529358bbcc97645d2e3eb6c9f53b09c67197e2570cea00e4de5b2010c",
   "catene": 36,
   "citta": 129,
   "formato": "prodotto|dettaglio|img|negozio|citta|lat|lon|prezzo|date|nota",
