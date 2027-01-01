@@ -1,15 +1,15 @@
 {
-  "aggiornato": "2026-12-31",
-  "offerte": 23216,
-  "sha256_offerte": "9bb6839fdd1e12602a0c99a8ded4751978fccb7d671c1ef62c4dd8032138578b",
-  "catene": 36,
-  "citta": 129,
+  "aggiornato": "2027-01-01",
+  "offerte": 20901,
+  "sha256_offerte": "d5cafcaeddee487e256d2572d3f6d67363f3335bb1703e2b66613c8b63c3ee86",
+  "catene": 28,
+  "citta": 122,
   "formato": "prodotto|dettaglio|img|negozio|citta|lat|lon|prezzo|date|nota",
   "fonte": "Volantini ufficiali delle catene; negozi ed edizioni zonali verificati anche via Radar Volantini - Prezzi in Vista (https://www.prezzinvista.it/) e OpenStreetMap",
   "copertura_ok": true,
-  "offerte_scadute": 0,
-  "qualita_righe": 249,
-  "sha256_qualita": "d66286764c5bcebfd0c1dc7b0d043ce7225df4f900360688a903aef8d28995f0",
+  "offerte_scadute": 943,
+  "qualita_righe": 217,
+  "sha256_qualita": "b4ee669c82429dcbae08b65225ac9371dab762ffaacc29cb9f2088c0bebd2792",
   "varianti_righe": 534,
   "sha256_varianti": "5508b3a3200c7491f0bc31aa104d671d484cc9090faa4139affed1f85005e851"
 }
